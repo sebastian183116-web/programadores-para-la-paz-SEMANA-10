@@ -1,0 +1,17 @@
+Semana 10 - Definición de una iteración simple
+
+¿Qué 2 tareas del backlog harías primero?
+1. Registrar una incidencia para dejar evidencia del caso.
+2. Recibir una alerta en Telegram para revisar un nuevo reporte.
+
+¿Por qué son las más importantes?
+Son la base del flujo completo: sin la posibilidad de registrar una incidencia no existe información que procesar, y sin la alerta en Telegram el equipo no se entera a tiempo de que hay un nuevo reporte que atender. Estas dos tareas permiten validar rápidamente si el sistema cumple su función principal antes de agregar funcionalidades adicionales.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+Una tarea está terminada cuando cumple con criterios claros de calidad mínima y queda evidenciada en el repositorio del proyecto.
+
+Definición simple de terminado:
+- Funciona: la tarea se ejecuta sin errores en un caso de prueba básico.
+- Fue probada: se verificó manualmente que el comportamiento es el esperado.
+- Quedó registrada en Git: el código y los cambios están commiteados y subidos al repositorio.
+- Está documentada: existe una breve descripción de qué hace y cómo se usa.

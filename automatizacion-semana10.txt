@@ -1,0 +1,21 @@
+Semana 10 - Diseño de una automatización simple (n8n + Telegram)
+
+¿Qué evento activa el flujo?
+El evento que activa el flujo es el registro de un nuevo reporte o incidencia en el sistema (por ejemplo, una nueva entrada creada a través de la API del proyecto).
+
+¿Qué mensaje se enviaría a Telegram?
+"Nuevo reporte recibido. Revisar sistema para más detalles."
+
+¿Qué información no debería enviarse por seguridad?
+- Nombres completos de las personas involucradas.
+- Documentos de identidad.
+- Direcciones físicas.
+- Números de teléfono.
+- Claves, tokens o credenciales de acceso.
+- Cualquier dato sensible o personal que permita identificar directamente a alguien.
+
+Flujo resumido:
+1. Se crea un nuevo reporte en el sistema.
+2. n8n detecta el evento mediante un webhook o consulta periódica.
+3. n8n envía un mensaje genérico y no sensible al canal o bot de Telegram.
+4. El equipo coordinador recibe la notificación y revisa el reporte directamente en el sistema, donde sí existen los controles de acceso adecuados.
